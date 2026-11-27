@@ -1,0 +1,40 @@
+-- Community Pulse | 013: let owners edit and delete their own PENDING needs (Stage 2B)
+--
+-- STATUS: FOR REVIEW. Do not run until approved.
+--
+-- WHY: RLS decides WHICH ROWS a role may touch, but the `authenticated` API role also needs table-level privileges.
+--   * Migrations 006 and 012 granted UPDATE on two columns only (`status`, `admin_note`).
+--   * No DELETE privilege on `needs` has been granted so far (migration 005: "added in the stage that needs them").
+-- Without the grants below the API answers "42501: permission denied for table needs" even though the policies are correct.
+--
+-- WHAT THIS FILE DOES (two statements, nothing else):
+--   1. UPDATE on exactly the columns of the Submit/Edit form: title, description, category_id, governorate, city, image_path.
+--      Columns that are NOT granted stay unwritable through the API for everybody (priority, affected_people, neighborhood,
+--      latitude, longitude, created_at, ...). `status` and `admin_note` keep their earlier grants (006, 012).
+--   2. DELETE on needs (table-level; PostgreSQL has no column-level DELETE).
+--
+-- WHO MAY ACTUALLY EDIT / DELETE (already enforced by the database since migrations 002 and 003, NOT by this file):
+--   * RLS `needs_update_own_pending` -> USING (created_by = auth.uid() and status = 'pending')
+--                                       WITH CHECK (created_by = auth.uid() and status = 'pending'):
+--                                       an owner can only change their own need while it is pending, and can never move it out of 'pending'.
+--   * RLS `needs_delete_own_pending` -> USING (created_by = auth.uid() and status = 'pending').
+--   * RLS `needs_update_admin` / `needs_delete_admin` -> unchanged: admins only.
+--   * Trigger `needs_guard_update`   -> a non-admin who changes status, votes_count, impact_score, admin_note, reviewed_by,
+--                                       reviewed_at or created_by gets "42501: not allowed to modify moderation fields".
+--   * Trigger `needs_touch`          -> bumps updated_at only when something other than votes_count changed.
+--   * Trigger `needs_notify_status`  -> fires only when `status` changes, so editing a need notifies nobody.
+--   * Storage policies (004)         -> users upload to / delete from their own `<user-id>/` folder in `need-images` only.
+--   * Foreign keys (001)             -> deleting a need cascades to its votes, comments, notifications and initiative links.
+--                                       A pending need normally has none; an admin may have moved a need back to pending.
+--
+-- SIDE EFFECTS TO KNOW ABOUT (the grants apply to the role, RLS still limits the rows):
+--   * An ADMIN can now also edit the six form columns of any need, and delete any need, through the API
+--     (they could already do both in the SQL Editor). The admin UI does not use this yet.
+--   * A non-admin who sends a granted column on a row that is not their own pending need changes 0 rows (RLS); the app treats
+--     "0 rows" as "this need can no longer be changed".
+--
+-- Does NOT: create tables, add or change an RLS policy, add or change a trigger, or touch any data.
+-- Safe to run more than once (GRANT is idempotent).
+
+grant update (title, description, category_id, governorate, city, image_path) on public.needs to authenticated;
+grant delete on public.needs to authenticated;

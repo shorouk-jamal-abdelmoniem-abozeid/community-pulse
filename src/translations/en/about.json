@@ -1,0 +1,65 @@
+{
+  "numberLocale": "en-US",
+  "eyebrow": "About Community Pulse",
+  "title": "A platform that connects citizens with the needs of their communities",
+  "idea": "Community Pulse is a digital platform that connects citizens with the needs and problems of their communities, turning scattered observations into clear, public priorities.",
+  "vision": {
+    "title": "Our vision",
+    "text": "Building a more connected and participatory community, where everyone can see what their area needs and help shape what comes next."
+  },
+  "mission": {
+    "title": "Our mission",
+    "text": "Helping citizens share needs, support priorities, and follow progress in one transparent place open to everyone."
+  },
+  "goals": {
+    "title": "Our goals",
+    "subtitle": "What we are working towards.",
+    "items": {
+      "voice": {
+        "title": "Amplify citizens' voices",
+        "text": "Give every person an easy way to report what matters in their area."
+      },
+      "participation": {
+        "title": "Encourage participation",
+        "text": "Invite people to support needs, comment, join initiatives and answer surveys."
+      },
+      "tracking": {
+        "title": "Track needs",
+        "text": "Make the status of every published need visible from review to resolution."
+      },
+      "decisions": {
+        "title": "Support better decisions",
+        "text": "Turn community support into clear data that helps set priorities."
+      }
+    }
+  },
+  "how": {
+    "title": "How it works",
+    "subtitle": "Four steps from a report to visible progress.",
+    "steps": {
+      "submit": {
+        "title": "Submit a need",
+        "text": "A citizen describes a need with a location and an optional photo."
+      },
+      "review": {
+        "title": "Admin review",
+        "text": "Moderators review each submission before it is published."
+      },
+      "participate": {
+        "title": "Community participation",
+        "text": "Citizens support and discuss published needs so priorities emerge."
+      },
+      "track": {
+        "title": "Track progress",
+        "text": "Follow the need as its status changes and get notified of updates."
+      }
+    }
+  },
+  "independent": "Community Pulse is an independent platform and is not officially connected to any government agency.",
+  "cta": {
+    "title": "Be part of the pulse",
+    "text": "Share a need in your area or see what your community is asking for.",
+    "primary": "Submit a need",
+    "secondary": "Browse needs"
+  }
+}

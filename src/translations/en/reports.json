@@ -1,0 +1,35 @@
+{
+  "title": "Reports & analytics",
+  "subtitle": "Live figures from community needs: what people report, where, and what they support.",
+  "setup": "Supabase isn't configured yet. Add your URL and anon key to .env (see the README).",
+  "loading": "Loading reports…",
+  "noData": "No data yet",
+  "empty": {
+    "title": "No data to report yet",
+    "text": "Charts will appear once community needs are published."
+  },
+  "error": {
+    "title": "Couldn't load the reports",
+    "text": "Something went wrong while loading the statistics. Please try again.",
+    "retry": "Try again"
+  },
+  "totals": {
+    "needs": "Community needs",
+    "votes": "Votes (supports)",
+    "comments": "Comments"
+  },
+  "byStatus": "Needs by status",
+  "byCategory": "Needs by category",
+  "byGovernorate": "Needs by governorate (top 10)",
+  "trend": {
+    "title": "Voting trend",
+    "range": "Time range",
+    "days": "{{count}} days",
+    "none": "No votes were cast in this period.",
+    "aria": "Line chart of votes per day, {{total}} votes in total"
+  },
+  "top": {
+    "title": "Most supported needs",
+    "none": "No needs have received votes yet."
+  }
+}

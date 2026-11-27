@@ -1,0 +1,131 @@
+{
+  "hero": {
+    "eyebrow": "An independent community platform",
+    "title": "Your Voice Can Make a Difference",
+    "subtitle": "Report the needs of your area, support your neighbours' priorities, and follow their progress step by step — in one transparent place open to everyone.",
+    "ctaPrimary": "Submit a need",
+    "ctaSecondary": "Explore needs",
+    "sampleLabel": "How a need moves forward",
+    "accountHint": "Browsing is open to everyone. A free account lets you submit and support needs.",
+    "example": {
+      "title": "Street lighting on the main road",
+      "location": "Governorate — City"
+    },
+    "badge": "Illustrative example"
+  },
+  "stats": {
+    "needs": "needs reported",
+    "supporters": "citizen supports",
+    "resolved": "needs resolved",
+    "governorates": "participating governorates",
+    "label": "Platform statistics",
+    "note": "Live figures from published needs on the platform."
+  },
+  "categories": {
+    "title": "Popular categories",
+    "subtitle": "Browse needs by the area you care about.",
+    "count": "{{n}} needs"
+  },
+  "latest": {
+    "title": "Latest community needs",
+    "subtitle": "Cases shared by citizens that are waiting for your support.",
+    "viewAll": "View all",
+    "supporters": "supporters",
+    "empty": {
+      "title": "No needs have been published yet",
+      "text": "Be the first to report a need in your area."
+    },
+    "error": {
+      "title": "Could not load the latest needs",
+      "text": "Please refresh the page or try again in a moment."
+    }
+  },
+  "how": {
+    "title": "How it works",
+    "subtitle": "Three simple steps from idea to follow-up.",
+    "steps": {
+      "1": {
+        "title": "Report",
+        "text": "Describe the need clearly with a specific location and an optional photo. Our team reviews it before it is published."
+      },
+      "2": {
+        "title": "Support",
+        "text": "Vote for the needs you consider important and share your view in the comments so real community priorities emerge."
+      },
+      "3": {
+        "title": "Follow",
+        "text": "Watch a need move from review to action and get a notification at every update."
+      }
+    }
+  },
+  "initiatives": {
+    "title": "Community initiatives",
+    "subtitle": "Organised efforts working to meet needs.",
+    "organizer": "Organizer",
+    "viewAll": "All initiatives",
+    "empty": "No active initiatives have been published yet."
+  },
+  "surveys": {
+    "title": "Community surveys",
+    "subtitle": "Join surveys that help rank priorities.",
+    "viewAll": "All surveys",
+    "questions": "questions",
+    "participate": "Take part",
+    "empty": "No open surveys right now.",
+    "closesOn": "Closes on {{date}}",
+    "noEnd": "No closing date"
+  },
+  "cta": {
+    "title": "Start with one observation",
+    "text": "Every problem documented clearly brings us closer to solving it. Share a need or see what your community is asking for.",
+    "primary": "Submit a need",
+    "secondary": "Browse needs",
+    "noAccount": "New here?",
+    "register": "Create a free account"
+  },
+  "about": {
+    "title": "What is Community Pulse?",
+    "text": "Community Pulse is an independent platform where people report the needs of their neighbourhoods, support the ones that matter most, and follow what happens next. It turns scattered complaints into clear, public priorities.",
+    "points": {
+      "transparent": {
+        "title": "Transparent",
+        "text": "Every published need and its status is visible to everyone."
+      },
+      "reviewed": {
+        "title": "Reviewed",
+        "text": "Submissions are checked by moderators before they are published."
+      },
+      "community": {
+        "title": "Community-driven",
+        "text": "Support from citizens shows what matters most."
+      }
+    }
+  },
+  "participate": {
+    "title": "Ways to take part",
+    "subtitle": "Choose how you want to contribute — each takes only a few minutes.",
+    "ways": {
+      "submit": {
+        "title": "Submit a need",
+        "text": "Describe a problem in your area with a location and an optional photo.",
+        "cta": "Submit now"
+      },
+      "support": {
+        "title": "Support and comment",
+        "text": "Vote for needs you agree with and add your view.",
+        "cta": "Browse needs"
+      },
+      "initiatives": {
+        "title": "Join an initiative",
+        "text": "Find organised efforts and join the ones near you.",
+        "cta": "See initiatives"
+      },
+      "surveys": {
+        "title": "Take a survey",
+        "text": "Help rank community priorities by answering short surveys.",
+        "cta": "See surveys"
+      }
+    }
+  },
+  "unavailable": "This content could not be loaded right now."
+}

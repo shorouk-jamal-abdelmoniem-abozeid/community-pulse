@@ -1,0 +1,24 @@
+-- Community Pulse | 012: let the API update a need's moderator note (Stage 2A)
+--
+-- WHY: RLS decides WHICH ROWS a role may change, but the `authenticated` API role also needs the table-level
+-- UPDATE privilege for each column it writes. Migration 006 granted UPDATE on `status` only; this adds `admin_note`
+-- so an admin can save a note together with a status change (or edit the note on its own).
+--
+-- WHO MAY ACTUALLY CHANGE admin_note (already enforced by the database since migrations 002 and 003, not by this file):
+--   * RLS policy `needs_update_admin` -> only an admin can update any need. An owner can only update their own pending need.
+--   * Trigger `needs_guard_update`    -> a non-admin who sends `admin_note` (or status, votes_count, impact_score,
+--                                         reviewed_by, reviewed_at, created_by) gets
+--                                         "42501: not allowed to modify moderation fields", even though the column grant
+--                                         below applies to every logged-in user.
+--   * Trigger `needs_notify_status`   -> fires only when `status` changes, so saving a note on its own notifies nobody.
+--
+-- IMPORTANT: admin_note is a USER-VISIBLE "note from the moderators". The table-level SELECT grant from migration 005
+-- lets anyone read it through the API for public needs (for rejected needs only the author and admins can read it, by RLS).
+-- Never store private or internal information in it.
+--
+-- No length CHECK is added on purpose (decided for Stage 2A). The admin form limits the note to 1000 characters in the
+-- browser only; that limit is not enforced by the database.
+--
+-- Safe to run more than once. It does not create tables, change RLS policies, change triggers or touch any data.
+
+grant update (admin_note) on public.needs to authenticated;

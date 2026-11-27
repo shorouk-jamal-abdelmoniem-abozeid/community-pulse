@@ -1,0 +1,41 @@
+{
+  "title": "Contact us",
+  "welcome": "We'd love to hear from you. Send us a question, suggestion or problem and the team will get back to you.",
+  "info": {
+    "write": {
+      "title": "Write to us",
+      "text": "Use the form and tell us as much as you can so we can help."
+    },
+    "reply": {
+      "title": "We read every message",
+      "text": "Messages are reviewed by the platform administrators."
+    }
+  },
+  "fields": {
+    "name": "Full name",
+    "email": "Email address",
+    "subject": "Subject",
+    "message": "Message"
+  },
+  "send": "Send message",
+  "sending": "Sending…",
+  "success": "Thank you! Your message was sent. We'll get back to you by email.",
+  "setup": "The Supabase connection is not configured, so the contact form can't be used yet.",
+  "errors": {
+    "nameRequired": "Name is required.",
+    "nameShort": "Name must be at least 2 characters.",
+    "nameLong": "Name is too long (max 100 characters).",
+    "emailRequired": "Email is required.",
+    "emailInvalid": "Enter a valid email address.",
+    "subjectRequired": "Subject is required.",
+    "subjectShort": "Subject must be at least 3 characters.",
+    "subjectLong": "Subject is too long (max 150 characters).",
+    "messageRequired": "Message is required.",
+    "messageShort": "Message must be at least 10 characters.",
+    "messageLong": "Message is too long (max 3000 characters).",
+    "permission": "Sending messages isn't enabled yet. Please try again later.",
+    "invalid": "Some of the details are not valid. Please check the form.",
+    "network": "Couldn't reach the server. Check your connection and try again.",
+    "generic": "Your message couldn't be sent. Please try again."
+  }
+}

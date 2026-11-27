@@ -1,0 +1,213 @@
+{
+  "setup": {
+    "title": "Supabase setup required",
+    "text": "Add your Supabase URL and anon key to the .env file and restart the dev server to load community needs. See the README for the steps."
+  },
+  "list": {
+    "title": "Community needs",
+    "subtitle": "Browse the needs shared by citizens across Egypt. Search by keyword or filter by category.",
+    "submit": "Submit a need",
+    "searchLabel": "Search",
+    "searchPlaceholder": "Search by title or description…",
+    "searchButton": "Search",
+    "categoryLabel": "Category",
+    "allCategories": "All categories",
+    "clearFilters": "Clear filters",
+    "resultsCount": "{{total}} results",
+    "loading": "Loading community needs",
+    "empty": {
+      "title": "No community needs yet",
+      "text": "Approved needs will appear here. Be the first to share one."
+    },
+    "noResults": {
+      "title": "No matching needs",
+      "text": "Try different keywords or choose another category."
+    },
+    "error": {
+      "title": "Couldn't load community needs",
+      "text": "Something went wrong while loading the list. Please try again.",
+      "retry": "Try again"
+    }
+  },
+  "card": {
+    "noCategory": "Uncategorized"
+  },
+  "pagination": {
+    "prev": "Previous",
+    "next": "Next",
+    "status": "Page {{page}} of {{total}}"
+  },
+  "details": {
+    "back": "Back to community needs",
+    "loading": "Loading…",
+    "description": "Description",
+    "category": "Category",
+    "governorate": "Governorate",
+    "city": "City or village",
+    "author": "Submitted by",
+    "date": "Date submitted",
+    "anonymous": "A community member",
+    "ownerPending": "Your need is waiting for review. Only you can see it until the team approves it.",
+    "ownerRejected": "This need was not approved, so it is only visible to you.",
+    "notFound": {
+      "title": "Need not found",
+      "text": "This need doesn't exist, or it hasn't been published yet."
+    },
+    "error": {
+      "title": "Couldn't load this need",
+      "text": "Something went wrong while loading the details. Please try again."
+    },
+    "moderatorNote": "Note from the moderators",
+    "updated": "Your changes were saved."
+  },
+  "manage": {
+    "edit": "Edit",
+    "delete": "Delete",
+    "deleting": "Deleting…",
+    "confirmDelete": "Delete this need permanently? Its photo will be deleted too. This can't be undone."
+  },
+  "edit": {
+    "title": "Edit your need",
+    "subtitle": "You can change a need while it is waiting for review. Once the team has reviewed it, it can no longer be edited.",
+    "reviewNote": "Your need stays pending after you save, and the team will review it before it appears publicly.",
+    "submit": "Save changes",
+    "submitting": "Saving…",
+    "cancel": "Cancel",
+    "back": "Back to my needs",
+    "viewNeed": "View the need",
+    "notOwner": {
+      "title": "You can't edit this need",
+      "text": "You can only edit needs that you submitted yourself."
+    },
+    "locked": {
+      "title": "This need can't be edited",
+      "text": "A need can only be edited while it is waiting for review. This one has already been reviewed."
+    }
+  },
+  "submit": {
+    "title": "Submit a community need",
+    "subtitle": "Describe a problem or need in your area. Clear details help others understand and support it.",
+    "reviewNote": "New needs are reviewed by the team before they appear publicly.",
+    "fields": {
+      "title": "Title",
+      "titlePlaceholder": "e.g. Street lighting is missing on the main road",
+      "description": "Description",
+      "descriptionPlaceholder": "Explain what the problem is, where exactly it is, and who it affects…",
+      "descriptionHint": "At least 20 characters.",
+      "category": "Category",
+      "categoryPlaceholder": "Select a category",
+      "governorate": "Governorate",
+      "governoratePlaceholder": "Select a governorate",
+      "city": "City or village",
+      "cityPlaceholder": "e.g. Tahta"
+    },
+    "loadingCategories": "Loading categories…",
+    "categoriesError": "Couldn't load the categories, so a need can't be submitted right now. Please refresh the page.",
+    "noCategories": "No categories are available yet. Ask the site administrator to add them.",
+    "submit": "Submit need",
+    "submitting": "Submitting…",
+    "success": {
+      "title": "Your need was submitted",
+      "text": "Thank you! Your need is now waiting for review. It will appear in the public list once the team approves it.",
+      "view": "View my submission",
+      "another": "Submit another need",
+      "browse": "Browse community needs"
+    },
+    "image": {
+      "label": "Photo (optional)",
+      "add": "Add a photo",
+      "hint": "JPG, PNG or WEBP, up to 5 MB.",
+      "change": "Change",
+      "remove": "Remove",
+      "previewAlt": "Preview of the selected photo",
+      "current": "Current photo",
+      "replace": "Replace",
+      "keepCurrent": "Keep current photo",
+      "removedNote": "The current photo will be removed when you save."
+    }
+  },
+  "validation": {
+    "titleRequired": "Title is required.",
+    "titleShort": "Title must be at least 5 characters.",
+    "titleLong": "Title is too long (max 150 characters).",
+    "descriptionRequired": "Description is required.",
+    "descriptionShort": "Description must be at least 20 characters.",
+    "descriptionLong": "Description is too long (max 5000 characters).",
+    "categoryRequired": "Please select a category.",
+    "governorateRequired": "Please select a governorate.",
+    "cityRequired": "City or village is required.",
+    "cityShort": "City or village must be at least 2 characters.",
+    "cityLong": "City or village is too long (max 100 characters).",
+    "imageType": "Only JPG, JPEG, PNG or WEBP images are allowed.",
+    "imageSize": "The image is too large. The maximum size is 5 MB."
+  },
+  "errors": {
+    "permission": "You don't have permission to do this. Please log in again and try once more.",
+    "profileMissing": "Your profile could not be found. Try logging out and back in.",
+    "invalidData": "Some of the information isn't valid. Please check the form and try again.",
+    "network": "Couldn't reach the server. Check your connection and try again.",
+    "generic": "Something went wrong. Please try again.",
+    "imageUpload": "The photo couldn't be uploaded, so your need was not submitted. Remove the photo or try again.",
+    "notEditable": "This need can no longer be changed. It may have been reviewed or deleted.",
+    "imageUploadEdit": "The photo couldn't be uploaded, so your changes were not saved. Remove the photo or try again."
+  },
+  "governorates": {
+    "cairo": "Cairo",
+    "giza": "Giza",
+    "alexandria": "Alexandria",
+    "qalyubia": "Qalyubia",
+    "port-said": "Port Said",
+    "suez": "Suez",
+    "dakahlia": "Dakahlia",
+    "sharqia": "Sharqia",
+    "gharbia": "Gharbia",
+    "monufia": "Monufia",
+    "beheira": "Beheira",
+    "kafr-el-sheikh": "Kafr El Sheikh",
+    "damietta": "Damietta",
+    "ismailia": "Ismailia",
+    "fayoum": "Fayoum",
+    "beni-suef": "Beni Suef",
+    "minya": "Minya",
+    "assiut": "Assiut",
+    "sohag": "Sohag",
+    "qena": "Qena",
+    "luxor": "Luxor",
+    "aswan": "Aswan",
+    "red-sea": "Red Sea",
+    "new-valley": "New Valley",
+    "matrouh": "Matrouh",
+    "north-sinai": "North Sinai",
+    "south-sinai": "South Sinai"
+  },
+  "vote": {
+    "support": "Support this need",
+    "supported": "Supported",
+    "loginToSupport": "Log in to support",
+    "count_one": "{{count}} supporter",
+    "count_other": "{{count}} supporters"
+  },
+  "comments": {
+    "title": "Comments",
+    "label": "Add a comment",
+    "placeholder": "Share your thoughts or useful details…",
+    "submit": "Post comment",
+    "loginLink": "Log in",
+    "loginText": "to join the discussion.",
+    "loading": "Loading comments…",
+    "empty": "No comments yet. Start the conversation.",
+    "loadError": "Couldn't load the comments.",
+    "hidden": "Hidden by moderators",
+    "edit": "Edit",
+    "delete": "Delete",
+    "save": "Save",
+    "cancel": "Cancel",
+    "hide": "Hide",
+    "unhide": "Unhide",
+    "confirmDelete": "Delete this comment?",
+    "validation": {
+      "required": "Please write a comment.",
+      "long": "The comment is too long (max {{max}} characters)."
+    }
+  }
+}

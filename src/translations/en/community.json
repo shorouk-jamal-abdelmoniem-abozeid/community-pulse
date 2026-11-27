@@ -1,0 +1,89 @@
+{
+  "setup": "Supabase isn't configured yet. Add your URL and anon key to .env (see the README).",
+  "loading": "Loading…",
+  "back": "Back",
+  "view": "View details",
+  "login": "Log in",
+  "loadError": "Something went wrong while loading. Please try again.",
+  "retry": "Try again",
+  "surveys": {
+    "title": "Community surveys",
+    "subtitle": "Share your opinion and see what the community thinks.",
+    "empty": {
+      "title": "No surveys yet",
+      "text": "Published surveys will appear here."
+    },
+    "open": "Open",
+    "closed": "Closed",
+    "closesOn": "Closes on {{date}}",
+    "noEnd": "No closing date",
+    "back": "Back to surveys",
+    "notFound": {
+      "title": "Survey not found",
+      "text": "This survey doesn't exist or isn't published yet."
+    },
+    "required": "Required",
+    "textHint": "Write your answer",
+    "multipleHint": "Choose one or more",
+    "submit": "Submit answers",
+    "submitting": "Submitting…",
+    "loginPrompt": "to take part in this survey.",
+    "answerRequired": "Please answer every required question.",
+    "textTooLong": "Answers can be at most 2000 characters.",
+    "thanks": "Thank you! Your answers were saved.",
+    "already": "You have already taken this survey.",
+    "alreadyRace": "You have already taken this survey, or it is no longer open.",
+    "results": "Results",
+    "votes_one": "{{count}} vote",
+    "votes_other": "{{count}} votes",
+    "textNotShown": "Written answers are not shown publicly.",
+    "resultsLocked": "Results appear after you take part, or when the survey closes.",
+    "resultsHidden": "The results of this survey are not public.",
+    "closedNote": "This survey is closed."
+  },
+  "initiatives": {
+    "title": "Community initiatives",
+    "subtitle": "Join local efforts that turn community needs into action.",
+    "empty": {
+      "title": "No initiatives yet",
+      "text": "Published initiatives will appear here."
+    },
+    "participants_one": "{{count}} participant",
+    "participants_other": "{{count}} participants",
+    "organizer": "Organizer",
+    "location": "Location",
+    "date": "Date",
+    "back": "Back to initiatives",
+    "notFound": {
+      "title": "Initiative not found",
+      "text": "This initiative doesn't exist or isn't published yet."
+    },
+    "join": "Join this initiative",
+    "leave": "Leave initiative",
+    "joined": "You are taking part",
+    "loginToJoin": "Log in to join",
+    "closedNote": "This initiative is no longer open for joining."
+  },
+  "notifications": {
+    "title": "Notifications",
+    "subtitle": "Updates about your needs and comments.",
+    "unread": "{{count}} unread",
+    "markRead": "Mark as read",
+    "markAll": "Mark all as read",
+    "read": "Read",
+    "new": "New",
+    "bell": "Notifications",
+    "empty": {
+      "title": "No notifications",
+      "text": "You'll be notified when something changes on your needs."
+    },
+    "types": {
+      "need_approved": "Your need was approved and is now public.",
+      "need_rejected": "Your need was not approved.",
+      "status_changed": "The status of your need changed.",
+      "need_resolved": "Your need was marked as resolved.",
+      "comment_reply": "Someone replied to your comment."
+    },
+    "openNeed": "Open need"
+  }
+}

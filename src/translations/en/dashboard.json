@@ -1,0 +1,51 @@
+{
+  "title": "My dashboard",
+  "welcome": "Welcome, {{name}}",
+  "subtitle": "Your needs, supports and comments in one place.",
+  "loading": "Loading your dashboard…",
+  "view": "View details",
+  "tabs": {
+    "label": "Dashboard sections",
+    "overview": "Overview",
+    "needs": "My needs",
+    "votes": "My votes",
+    "comments": "My comments"
+  },
+  "stats": {
+    "total": "Needs submitted",
+    "pending": "Pending review",
+    "approved": "Approved",
+    "rejected": "Rejected",
+    "votesReceived": "Votes received",
+    "comments": "Comments written"
+  },
+  "needs": {
+    "submit": "Submit a need",
+    "note": "The status of a need can only be changed by the review team.",
+    "empty": {
+      "title": "You haven't submitted any needs",
+      "text": "Share a need in your area and the community can support it."
+    },
+    "manageNote": "You can edit or delete a need while it is pending.",
+    "deleted": "Your need was deleted."
+  },
+  "votes": {
+    "browse": "Browse community needs",
+    "empty": {
+      "title": "You haven't supported any needs yet",
+      "text": "Needs you support will be listed here."
+    }
+  },
+  "comments": {
+    "needUnavailable": "This need is no longer available",
+    "empty": {
+      "title": "You haven't written any comments",
+      "text": "Your comments on community needs will be listed here."
+    }
+  },
+  "error": {
+    "title": "Couldn't load your dashboard",
+    "text": "Something went wrong while loading your data. Please try again.",
+    "retry": "Try again"
+  }
+}

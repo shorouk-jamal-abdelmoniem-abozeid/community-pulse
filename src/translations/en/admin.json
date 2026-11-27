@@ -1,0 +1,132 @@
+{
+  "loading": "Loading…",
+  "forbidden": {
+    "title": "Access denied",
+    "text": "This area is only for site administrators.",
+    "home": "Back to home"
+  },
+  "title": "Admin dashboard",
+  "subtitle": "Review community needs and decide what gets published.",
+  "tabs": {
+    "dashboard": "Overview",
+    "needs": "Manage needs",
+    "label": "Admin sections",
+    "messages": "Messages"
+  },
+  "stats": {
+    "total": "Total needs",
+    "pending": "Pending review",
+    "approved": "Approved",
+    "rejected": "Rejected",
+    "open": "View",
+    "under_review": "Under review",
+    "in_progress": "In progress",
+    "resolved": "Resolved"
+  },
+  "dashboard": {
+    "awaiting": {
+      "title": "Waiting for review",
+      "text": "The newest needs that have not been approved or rejected yet.",
+      "empty": "Nothing is waiting for review. Great job!",
+      "all": "See all pending needs"
+    },
+    "error": {
+      "title": "Couldn't load the dashboard",
+      "text": "Something went wrong while loading the numbers. Please try again.",
+      "retry": "Try again"
+    }
+  },
+  "needs": {
+    "title": "Manage needs",
+    "subtitle": "Search every submitted need, filter by status, then approve or reject.",
+    "searchLabel": "Search",
+    "searchPlaceholder": "Title, description or city…",
+    "searchButton": "Search",
+    "statusLabel": "Status",
+    "allStatuses": "All statuses",
+    "resultsCount": "{{total}} results",
+    "clearFilters": "Clear filters",
+    "loading": "Loading needs",
+    "empty": {
+      "title": "No needs found",
+      "text": "No needs match the current filters."
+    },
+    "error": {
+      "title": "Couldn't load the needs",
+      "text": "Something went wrong while loading the list. Please try again.",
+      "retry": "Try again"
+    },
+    "view": "View details",
+    "submittedOn": "Submitted {{date}}"
+  },
+  "actions": {
+    "approve": "Approve",
+    "reject": "Reject",
+    "confirmReject": "Reject this need? It will stay hidden from the public."
+  },
+  "notice": {
+    "approved": "“{{title}}” was approved and is now public.",
+    "rejected": "“{{title}}” was rejected and stays hidden.",
+    "statusUpdated": "“{{title}}” is now “{{status}}”.",
+    "statusAndNoteUpdated": "“{{title}}” is now “{{status}}”, and the moderator note was saved.",
+    "noteSaved": "The moderator note for “{{title}}” was saved.",
+    "noteCleared": "The moderator note for “{{title}}” was removed."
+  },
+  "details": {
+    "back": "Back to manage needs",
+    "loading": "Loading…",
+    "notFound": {
+      "title": "Need not found",
+      "text": "This need doesn't exist or was removed."
+    },
+    "error": {
+      "title": "Couldn't load this need",
+      "text": "Something went wrong while loading the details. Please try again."
+    },
+    "moderation": "Moderation",
+    "moderationText": "Approved, under review, in progress and resolved needs are public. Pending and rejected needs stay hidden from everyone except their author and admins.",
+    "noActions": "This need is already being handled, so it has no approve/reject actions.",
+    "status": "Status",
+    "category": "Category",
+    "governorate": "Governorate",
+    "city": "City or village",
+    "author": "Submitted by",
+    "date": "Date submitted",
+    "anonymous": "A community member",
+    "description": "Description"
+  },
+  "statusPanel": {
+    "statusLabel": "Status",
+    "keep": "Keep current status ({{status}})",
+    "hint": {
+      "keep": "Choose a new status, or leave this as is to save only the note. Saving only the note does not notify the author.",
+      "makesPublic": "This makes the need public. The author is notified of the new status.",
+      "publicStays": "The need stays public. The author is notified of the new status.",
+      "rejected": "A rejected need is hidden from the public. The author is notified and can read your note, so add a short reason."
+    },
+    "noteLabel": "Note from the moderators",
+    "noteHint": "Shown on the need’s page to its author and, once the need is public, to everyone. Don’t write private or internal information here.",
+    "save": "Save changes",
+    "saving": "Saving…",
+    "confirmRejectPublic": "This need is public. Reject it and hide it from everyone except its author and admins?"
+  },
+  "messages": {
+    "error": {
+      "title": "Couldn't load messages",
+      "text": "Something went wrong while loading the messages. Please try again.",
+      "retry": "Try again"
+    },
+    "empty": {
+      "title": "No messages yet",
+      "text": "Messages sent through the contact form will appear here."
+    },
+    "summary": "{{total}} messages, {{unread}} unread",
+    "read": "Read",
+    "unread": "Unread",
+    "markRead": "Mark as read",
+    "markUnread": "Mark as unread",
+    "delete": "Delete",
+    "confirmDelete": "Delete this message permanently?",
+    "actionError": "The action failed. Please try again."
+  }
+}

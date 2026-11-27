@@ -1,0 +1,27 @@
+-- Community Pulse | 011: API grants for public.profiles
+--
+-- STATUS: PROPOSED, FOR REVIEW. Nothing has been executed from this file.
+-- The same statement was already applied MANUALLY on the live project during Stage 2, so running this file there
+-- changes nothing. It exists so that a NEW Supabase project can be rebuilt from the migrations alone.
+--
+-- WHY: migration 003 enables RLS on profiles and defines its policies (profiles_select, profiles_update_own,
+-- profiles_update_admin), but no migration granted the API role table-level access. The app reads the signed-in user's own
+-- profile after login (src/services/authService.ts: fetchProfile), and without a GRANT that request fails with
+-- "42501: permission denied for table profiles" even though the policy would allow the row.
+--
+-- WHAT IT ALLOWS (RLS and triggers still decide the rest):
+--   * SELECT: RLS policy profiles_select -> a user reads only their own row; admins read all rows.
+--   * UPDATE: RLS policies profiles_update_own / profiles_update_admin -> own row (admins: any row). The trigger
+--             profiles_guard (002) rejects any change of `role` or `id` made through the API, so nobody can promote themselves.
+--             The app does not update profiles yet; this is for the future profile editor.
+--   * anon (not logged in) gets NOTHING: author names are served by the public_profiles view (id, full_name, avatar_url only).
+--
+-- KNOWN LIMIT: a table-level UPDATE also covers `created_at`, so a user could edit their own "member since" date through the
+-- API (cosmetic). When the profile editor is built this can be narrowed to the editable columns
+-- (revoke update, then grant update (full_name, avatar_url, governorate, bio, preferred_language)). Not done here on purpose,
+-- to keep this file identical to what is already live.
+--
+-- Not included on purpose: grants for tables the app does not use (e.g. initiative_needs).
+-- Does not create tables, change any RLS policy, or touch data. Safe to run more than once.
+
+grant select, update on table public.profiles to authenticated;

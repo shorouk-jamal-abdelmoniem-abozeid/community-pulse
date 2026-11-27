@@ -1,0 +1,68 @@
+{
+  "brand": "Community Pulse",
+  "skipToContent": "Skip to content",
+  "nav": {
+    "home": "Home",
+    "needs": "Community Needs",
+    "initiatives": "Initiatives",
+    "surveys": "Surveys",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Log in",
+    "register": "Sign up",
+    "menu": "Menu",
+    "closeMenu": "Close menu",
+    "main": "Main navigation",
+    "profile": "My profile",
+    "logout": "Log out",
+    "admin": "Admin",
+    "dashboard": "My dashboard",
+    "notifications": "Notifications",
+    "reports": "Reports"
+  },
+  "language": {
+    "switchTo": "العربية",
+    "switchLabel": "Switch to Arabic"
+  },
+  "categories": {
+    "education": "Education",
+    "healthcare": "Healthcare",
+    "environment": "Environment",
+    "transportation": "Transportation",
+    "public-services": "Public Services",
+    "infrastructure": "Infrastructure",
+    "technology": "Technology",
+    "other": "Other"
+  },
+  "status": {
+    "pending": "Pending review",
+    "approved": "Approved",
+    "rejected": "Rejected",
+    "under_review": "Under review",
+    "in_progress": "In progress",
+    "resolved": "Resolved",
+    "planned": "Planned",
+    "active": "Active",
+    "open": "Open",
+    "completed": "Completed",
+    "cancelled": "Cancelled"
+  },
+  "footer": {
+    "tagline": "An independent community platform that connects citizens with local needs and helps reveal priorities through data.",
+    "explore": "Explore",
+    "account": "Account",
+    "disclaimer": "Community Pulse is an independent platform and is not officially connected to any Egyptian government agency.",
+    "rights": "© {{year}} Community Pulse — Graduation project."
+  },
+  "comingSoon": {
+    "badge": "Coming soon",
+    "title": "This page is being built",
+    "body": "The route and base layout are in place. The real functionality for this page will be implemented in a later stage of the project.",
+    "back": "Back to home"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "The link you followed doesn't exist or has moved.",
+    "back": "Back to home"
+  }
+}
